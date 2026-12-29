@@ -1,5 +1,7 @@
 # LumisReach MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sitefeng-lumisreach-mcp-266f7d4b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-sitefeng-lumisreach-mcp-266f7d4b)
+
 Give your AI agent a phone. LumisReach runs a hosted [MCP](https://modelcontextprotocol.io) server that lets Claude, Cursor and other MCP clients place AI phone calls, hold AI text conversations and read what was said.
 
 There is nothing to install. This repository holds the setup instructions; the server itself is a hosted service made by [LumisReach](https://www.lumisreach.com).
