@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "lumisreach": {
+      "type": "http",
+      "url": "https://mcp.lumisreach.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${LUMISREACH_API_KEY}"
+      }
+    }
+  }
+}

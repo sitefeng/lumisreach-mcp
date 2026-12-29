@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.lumisreach/lumisreach",
+  "title": "LumisReach",
+  "description": "Place AI phone calls, run AI text conversations and manage the agents that answer your calls.",
+  "version": "1.0.0",
+  "websiteUrl": "https://docs.lumisreach.com/api-reference/mcp",
+  "remotes": [{ "type": "streamable-http", "url": "https://mcp.lumisreach.com/mcp" }]
+}
